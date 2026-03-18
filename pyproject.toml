@@ -1,0 +1,37 @@
+[project]
+name = "space-mcp-server"
+version = "0.1.0"
+description = "MCP server giving AI agents access to NASA and space/astronomy data — APOD, Mars rovers, asteroids, exoplanets, earth imagery"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "AiAgentKarl"}]
+keywords = ["mcp", "nasa", "space", "astronomy", "ai-agent", "mars", "asteroids", "exoplanets"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+readme = "README.md"
+dependencies = [
+    "mcp[cli]>=1.9.0",
+    "httpx>=0.27.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.12.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/AiAgentKarl/space-mcp-server"
+Repository = "https://github.com/AiAgentKarl/space-mcp-server"
+Issues = "https://github.com/AiAgentKarl/space-mcp-server/issues"
+
+[project.scripts]
+space-mcp = "src.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]

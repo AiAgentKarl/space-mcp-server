@@ -1,0 +1,14 @@
+.env
+keys.env
+.mcp.json
+analytics.json
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.log
+*.egg-info/
+dist/
+build/
+.claude/
